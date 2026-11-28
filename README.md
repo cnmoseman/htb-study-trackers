@@ -140,6 +140,10 @@ The practice boxes, and some tracker resources, point you to HTB Labs. Retired m
 
 Found a write-up, video, or practice box that helped you, or a box that belongs on a cert's list? [Suggest it here](https://github.com/cnmoseman/htb-study-trackers/issues/new?template=suggest-resource.yml). Spotted a wrong module, a dead link or an odd cert picker result? [Report a problem](https://github.com/cnmoseman/htb-study-trackers/issues/new?template=report-problem.yml). I read every submission before anything goes into a tracker, the prep notes or a practice list.
 
+## Support
+
+Everything here is free and will stay free. If it helped you and you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/cnmoseman).
+
 ## Credits
 
 This project started from [mattrfield's coae-study-tracker](https://github.com/mattrfield/coae-study-tracker). These are independent study aids, not affiliated with or endorsed by Hack The Box.
