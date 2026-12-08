@@ -66,6 +66,12 @@
   .apps svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
   .acts .count{align-self:center;padding:0 4px;font:600 13px "IBM Plex Mono",monospace;color:var(--dim)}
   footer{margin-top:44px;padding:26px 0;border-top:1px solid var(--line);font:500 14px "Saira",sans-serif;color:var(--dim);text-align:center}
+  footer{position:relative;padding-inline:40px;font-size:12px}footer a{white-space:nowrap}
+  footer a.cm{position:absolute;right:0;bottom:22px;bottom:calc(26px + .5lh - 14px);border:0;transition:transform .2s}
+  footer a.cm:hover{transform:translateY(-2px)}
+  footer a.cm img{display:block}
+  @media (max-width:640px){footer{padding-inline:0}footer a.cm,footer a.cm:hover{position:static;display:block;width:max-content;margin:12px auto 0;transform:none}}
+  @media (prefers-reduced-motion:reduce){footer a.cm{transition:none}}
   @media (max-width:820px){.band,.band.rev{grid-template-columns:1fr}.band.rev .shot{order:-1;border-left:0}.shot{border-right:0;border-bottom:1px solid var(--line);min-height:210px}.shot.art{min-height:0;aspect-ratio:4/3}}
   @media (max-width:560px){.top .hwrap{padding-left:20px;padding-right:20px}.wrap{padding:0 20px}.chead img{width:84px;height:84px}}
 </style>
@@ -131,7 +137,7 @@
       </div>
       <div class="shot art"><img src="../assets/shots/cwee-resources.webp" alt="CWEE resources" width="520" height="390" loading="lazy"></div>
     </section>
-    <footer>Independent study aids, not affiliated with or endorsed by Hack The Box &middot; <a href="../">All certs</a> &middot; <a href="../picker/">Cert picker</a> &middot; <a href="../faq/">FAQ</a> &middot; <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=suggest-resource.yml&amp;cert=CWEE&amp;where=Not+sure&amp;title=%5BResource%5D+%5BCWEE%5D+">Suggest a resource</a> &middot; <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=report-problem.yml&amp;cert=CWEE&amp;where=Cert+page&amp;title=%5BProblem%5D+%5BCWEE%5D+">Report a problem</a><br><a href="https://ko-fi.com/cnmoseman">Support on Ko-fi</a></footer>
+    <footer>Independent study aids, not affiliated with or endorsed by Hack The Box &middot; <a href="../">All certs</a> &middot; <a href="../picker/">Cert picker</a> &middot; <a href="../faq/">FAQ</a> &middot; <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=suggest-resource.yml&amp;cert=CWEE&amp;where=Not+sure&amp;title=%5BResource%5D+%5BCWEE%5D+">Suggest a resource</a> &middot; <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=report-problem.yml&amp;cert=CWEE&amp;where=Cert+page&amp;title=%5BProblem%5D+%5BCWEE%5D+">Report a problem</a> &middot; <a href="https://ko-fi.com/cnmoseman">Support on Ko-fi</a><a class="cm" href="https://cnmoseman.github.io/" aria-label="Carter Moseman, home page"><img src="https://cnmoseman.github.io/assets/logo-htb.svg" width="28" height="28" alt=""></a></footer>
   </main>
 <script src="../assets/js/passed.js?v=2"></script>
 <script>

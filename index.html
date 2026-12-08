@@ -58,6 +58,12 @@
   .tile .lv.l1 i:first-child,.tile .lv.l2 i:nth-child(-n+2),.tile .lv.l3 i{background:var(--acc)}
   .tile:has(a:focus-visible){border-color:var(--acc)}
   footer{margin-top:clamp(44px,3.5vw,72px);padding:24px 0;border-top:1px solid var(--line);font:500 clamp(12px,.85vw,16px) "Saira",sans-serif;color:var(--dim);text-align:center}
+  footer{position:relative;padding-inline:40px}footer a{white-space:nowrap}
+  footer a.cm{position:absolute;right:0;bottom:20px;bottom:calc(24px + .5lh - 14px);border:0;transition:transform .2s}
+  footer a.cm:hover{transform:translateY(-2px)}
+  footer a.cm img{display:block}
+  @media (max-width:640px){footer{padding-inline:0}footer a.cm,footer a.cm:hover{position:static;display:block;width:max-content;margin:12px auto 0;transform:none}}
+  @media (prefers-reduced-motion:reduce){footer a.cm{transition:none}}
   @media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid .tile:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 7px)}}  /* odd last tile: centered */
   @media (max-width:560px){.tile .prog{font-size:11px;letter-spacing:.02em}.hero,.wrap{padding-left:20px;padding-right:20px}.hero .bar{font-size:11px;letter-spacing:.04em;margin-bottom:32px}}
   @media (max-width:340px){.hero{min-height:380px}}  /* tiny phones: the copy wraps more; cert pages match */
@@ -130,7 +136,7 @@
       </div>
     </section>
 
-    <footer>Independent study aids, not affiliated with or endorsed by Hack The Box · <a href="./picker/">Cert picker</a> · <a href="./faq/">FAQ</a> · <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=suggest-resource.yml&amp;cert=Not+cert-specific&amp;where=Not+sure&amp;title=%5BResource%5D+">Suggest a resource</a> · <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=report-problem.yml&amp;cert=Not+cert-specific&amp;where=Landing+page&amp;title=%5BProblem%5D+">Report a problem</a><br><a href="https://ko-fi.com/cnmoseman">Support on Ko-fi</a></footer>
+    <footer>Independent study aids, not affiliated with or endorsed by Hack The Box · <a href="./picker/">Cert picker</a> · <a href="./faq/">FAQ</a> · <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=suggest-resource.yml&amp;cert=Not+cert-specific&amp;where=Not+sure&amp;title=%5BResource%5D+">Suggest a resource</a> · <a href="https://github.com/cnmoseman/htb-study-trackers/issues/new?template=report-problem.yml&amp;cert=Not+cert-specific&amp;where=Landing+page&amp;title=%5BProblem%5D+">Report a problem</a> · <a href="https://ko-fi.com/cnmoseman">Support on Ko-fi</a><a class="cm" href="https://cnmoseman.github.io/" aria-label="Carter Moseman, home page"><img src="https://cnmoseman.github.io/assets/logo-htb.svg" width="28" height="28" alt=""></a></footer>
   </main>
 <script>
   /* saved progress on each tile (same-origin localStorage, set by the trackers) */
